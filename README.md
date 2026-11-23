@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+Krylson here, aka Piotr by my real name. My current work/learning status is that I am enrolled at an MSc in Aerospace Engineering in Specialization in systems and Structures in Warsaw. 
+
+ 🔭 I’m currently working on Random vibration quick-analysis tool for the application in aircraft and satelite structures. In the scope of the project I aim to further my AI agent tool skills with the use of Claude Code, while also working on the area of my interest. 
+ 
+👯 I’m looking to collaborate on vibrational and FEA analysis, especially one that includes the analysis of a structure with the use of composite materials.
+
+📫 How to reach me via mail on: krylowiczpiotr@gmail.com
 <!--
 **Krylson/Krylson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
